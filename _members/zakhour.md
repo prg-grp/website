@@ -26,7 +26,7 @@ profile:
     role: Doctoral Researcher
     website: https://grgz.me
     email: george.zakhour@unisg.ch
-    github: geezee
+    github: gzakhour
     address: >
         School of Computer Science<br />
         Torstrasse 25<br />

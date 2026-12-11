@@ -5,6 +5,6 @@ inline: true
 title: "Hacking Lab"
 university: University of St. Gallen
 semester: Spring&nbsp;2026
-past: false
+past: true
 external_page: https://courses.unisg.ch/event/events/by-term/bcfa3ae5-e57c-4b67-b89c-92e887a85405/15744908
 ---
