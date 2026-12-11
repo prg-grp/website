@@ -22,10 +22,10 @@ Make sure you setup your system as instructed [here](https://docs.github.com/en/
 > You can use [HomeBrew](https://brew.sh/) to install Ruby at the version specified in the `.ruby-version`:
 > ```
 > brew install chruby ruby-install
-> ruby-install ruby 3.2.2
+> ruby-install ruby 3.2
 > echo "source $(brew --prefix)/opt/chruby/share/chruby/chruby.sh" >> ~/.bashrc
 > echo "source $(brew --prefix)/opt/chruby/share/chruby/auto.sh" >> ~/.bashrc
-> echo "chruby ruby-3.2.2" >> ~/.bashrc
+> echo "chruby ruby-3.2" >> ~/.bashrc
 > ```
 
 ## License
