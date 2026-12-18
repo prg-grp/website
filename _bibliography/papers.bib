@@ -1,5 +1,22 @@
 ---
 ---
+@inproceedings{Moazen:2027:PlayingWithFire,
+  acronym = {USENIX Security},
+  file = {papers/2027_Playing-with-Fire-A-Systematic-Study-of-Infrastructure-as-Code-Security-and-its-Ecosystem.pdf},
+  author = {Moazen, Mojtaba and Spielmann, David and Di Grazia, Luca and Biagiola, Matteo and Salvaneschi, Guido and Balliu, Musard},
+  title = {Playing with Fire: A Systematic Study of Infrastructure-as-Code Security and its Ecosystem},
+  booktitle = {Proceedings of the 36th USENIX Security Symposium (USENIX Security)},
+  year = {2027},
+  month = aug,
+  location = {Denver, CO, USA},
+  publisher = {USENIX Association},
+  eprint = {2612.29095},
+  eprinttype = {arXiv},
+  supp = {https://zenodo.org/records/25193902},
+  keywords = {Infrastructure as Code, Terraform, Security, Static Analysis},
+  abstract = {Infrastructure as Code has become the standard for managing cloud infrastructure, yet its security implications have received limited systematic attention. We present the first systematic security analysis of the Terraform ecosystem, grounded in its architecture, execution lifecycle, and trust boundaries. We identify five threat classes spanning supply chain, input and control plane, runtime execution, core artifact, and state/backend compromise, and validate their feasibility through proof-of-concept exploits. Our analysis shows that security depends critically on how attacker-controlled inputs propagate to security-sensitive operations across Terraform modules. \par We therefore design and implement TFlow, a configurable inter-module static analyzer for source-to-sink reachability. We evaluate TFlow on 75 selected repositories maintained by Amazon, Google, and Microsoft. TFlow identifies 162 candidate paths in 49 repositories, of which manual validation confirms 144 vulnerable flows in 47 repositories, yielding 88.9% precision. Separately, at the time of writing, we have submitted 11 upstream vulnerability reports from TFlow and complementary analysis, collectively covering 14 unique repositories, all of which were confirmed by maintainers. Applying TFlow to 394,004 Terraform programs from 82,749 repositories identifies thousands of candidate security flows across the analyzed threat subclasses. Finally, 12 detection policies find Terraform-native defense mechanisms in only 69k of 1.5M files (4.55%), showing that explicit hardening is sparsely visible in real-world Terraform code.},
+}
+
 @article{Staeding:2026:ComposingCRDTs,
   projects = {crdtlib},
   acronym = {OOPSLA},
